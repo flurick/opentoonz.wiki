@@ -13,9 +13,19 @@ Thoughts and random ideas for possible future development.
 * Hover hints for panes and tools
 * Simple color selector and visible brush settings
 * Style editing clarification about auto update
+* Boring formats, png svg
+* Cleaned presets
 * mini explainer videos?
 
 ## Stability
 * Discreeter auto save 
 * Backup in the background for recovery
 * Rendering bailout? 
+
+## Extra
+* Mesh topology
+* Drag scenes into place
+* Auto rename imported levels
+* Split, jump, sequence levels
+* Shared vertex value, for more tweening
+* Puppet control widgets
