@@ -15,7 +15,7 @@ Thoughts and random ideas for possible future development.
 * Style editing clarification about auto update
 * Boring formats, png svg
 * Cleaned presets
-* mini explainer videos?
+* Mini explainer videos?
 
 ## Stability
 * Discreeter auto save 
