@@ -8,6 +8,7 @@ Thoughts and random ideas for possible future development.
   * or using sub-scenes and having a button to "Import selected into Edit.tnz" a la Blender "Storypencil" addon.
 * Bigger preview thumbnails for scenes
 * New scenes are unnamed
+* Status indicator
 
 ## Learnability
 * Hover hints for panes and tools
