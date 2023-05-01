@@ -1,5 +1,4 @@
-# Brainstorm
-Thoughts and random ideas for possible future development.
+# "Roadmap" / dev notes
 
 ## Storyboard
 
@@ -30,3 +29,9 @@ Thoughts and random ideas for possible future development.
 * Split, jump, sequence levels
 * Shared vertex value, for more tweening
 * Puppet control widgets
+
+
+
+## Stale branches
+* Recent FXs list https://github.com/opentoonz/opentoonz/pull/2140
+* portablestuff (not only windows?) https://github.com/opentoonz/opentoonz/compare/master...jpturcotte:opentoonz:portable-unix
