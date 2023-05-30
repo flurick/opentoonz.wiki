@@ -1,5 +1,17 @@
 # "Roadmap" / dev notes
 
+
+## Xsheet navigation 
+Maybe a keymap of what we have now would help to plan this out more:
+|  | Previous | Next | Create | Select | Split  | Join
+| - | - | - | - | - | - | - |
+| Drawing |  Arrow | Arrow | Alt+D | Arrows
+| "Level" | Shift+Up | Shift+Down | Alt+N  | Click top border of unselected drawing to select
+| Column | Arrow | Arrow | Select drawing and Alt+N | Click column header "cell"
+| Scene | | |Managed via commands in toolbar | Treated as normal column
+
+
+
 ## Storyboard
 
 * Play all scenes
